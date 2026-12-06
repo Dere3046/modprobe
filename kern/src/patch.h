@@ -1,3 +1,8 @@
+// SPDX-License-Identifier: GPL-2.0-only
+/*
+ * Copyright (C) 2026 dere3046
+ */
+
 #ifndef MODPROBE_PATCH_H
 #define MODPROBE_PATCH_H
 

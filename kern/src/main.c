@@ -1,3 +1,8 @@
+// SPDX-License-Identifier: GPL-2.0-only
+/*
+ * Copyright (C) 2026 dere3046
+ */
+
 #include <linux/kernel_read_file.h>
 #include <linux/module.h>
 #include <linux/ptrace.h>
