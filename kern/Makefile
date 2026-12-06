@@ -1,4 +1,4 @@
-obj-m := mymod.o
+obj-m := modprobe.o
 
 KDIR := $(KDIR)
 MDIR := $(realpath $(dir $(abspath $(lastword $(MAKEFILE_LIST)))))
@@ -9,8 +9,9 @@ ODIR := $(MDIR)/out/$(if $(VER),$(VER),unknown)
 DEPS := KallRecon
 include $(MDIR)/mk/deps.mk
 
-mymod-y := src/main.o $(DEPS_OBJS_ALL)
+modprobe-y := src/main.o src/patch.o $(DEPS_OBJS_ALL)
 
+ccflags-y += -I$(srctree)
 ccflags-y += -std=gnu11
 ccflags-y += -Wno-declaration-after-statement
 ccflags-y += -Wno-unused-variable
